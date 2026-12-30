@@ -13,15 +13,15 @@ Zampa está desarrollada por Sozo Labs. La web pública es https://www.getzampa.
 
 - [Zampa en App Store](https://apps.apple.com/us/app/zampa/id6762012593): app para iPhone.
 - [Zampa en Google Play](https://play.google.com/store/apps/details?id=com.sozolab.zampa): app para Android.
-- [Descargar Zampa](https://www.getzampa.com/download.html): página de descarga con enlaces a ambas tiendas.
+- [Descargar Zampa](https://www.getzampa.com/download): página de descarga con enlaces a ambas tiendas.
 
 ## Páginas
 
 - [Inicio](https://www.getzampa.com/): qué es Zampa, beneficios para clientes y comercios, y preguntas frecuentes.
 - [Prensa](https://www.getzampa.com/prensa): sala de prensa con presentación, datos clave, logo y capturas de la app descargables.
-- [Privacidad](https://www.getzampa.com/privacy.html): política de privacidad.
-- [Términos](https://www.getzampa.com/terms.html): términos y condiciones de uso.
-- [Eliminar cuenta](https://www.getzampa.com/delete-account.html): cómo eliminar tu cuenta y tus datos.
+- [Privacidad](https://www.getzampa.com/privacy): política de privacidad.
+- [Términos](https://www.getzampa.com/terms): términos y condiciones de uso.
+- [Eliminar cuenta](https://www.getzampa.com/delete-account): cómo eliminar tu cuenta y tus datos.
 
 ## Detalles
 
